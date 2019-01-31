@@ -26,3 +26,6 @@ You will need to map `/usr/lib/unifi/data` to a host directory in order to acces
 The official ubiquiti answer to this question is available [here](https://help.ubnt.com/hc/en-us/articles/212500127-UniFi-SSL-certificate-error-upon-opening-controller-page).
 
 This method would require you to use `docker exec` to enter the container.
+
+# Note
+Don't change the exposed Port of the Container because most of them are hard coded into the App. Otherwise miscellaneous Functions will not work as intended.
