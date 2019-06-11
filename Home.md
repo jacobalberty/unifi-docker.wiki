@@ -8,7 +8,7 @@ For now this will be a list of frequently asked questions with links to the answ
 
 ## Current method
 
-To use custom SSL certs, you must map a volume with the certs to /var/cert/unifi
+To use custom SSL certs, you must map a volume with the certs to /unifi/cert
 
 They should be named:
 ```
